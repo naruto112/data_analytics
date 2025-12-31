@@ -1,6 +1,6 @@
 ano;pais;qtd_litros;valor_usd
 1970;Afeganistão;0;0
-1970;Alemanha, República Democrática;0;0
+1970;Alemanha;0;0
 1970;Angola;0;0
 1970;Anguilla;0;0
 1970;Antilhas Holandesas;280;207
@@ -137,7 +137,7 @@ ano;pais;qtd_litros;valor_usd
 1970;África do Sul;0;0
 1970;Áustria;0;0
 1971;Afeganistão;0;0
-1971;Alemanha, República Democrática;0;0
+1971;Alemanha;0;0
 1971;Angola;0;0
 1971;Anguilla;0;0
 1971;Antilhas Holandesas;4800;3705
@@ -274,7 +274,7 @@ ano;pais;qtd_litros;valor_usd
 1971;África do Sul;0;0
 1971;Áustria;0;0
 1972;Afeganistão;0;0
-1972;Alemanha, República Democrática;4168;2630
+1972;Alemanha;4168;2630
 1972;Angola;0;0
 1972;Anguilla;0;0
 1972;Antilhas Holandesas;3000;1936
@@ -411,7 +411,7 @@ ano;pais;qtd_litros;valor_usd
 1972;África do Sul;0;0
 1972;Áustria;0;0
 1973;Afeganistão;0;0
-1973;Alemanha, República Democrática;12000;8250
+1973;Alemanha;12000;8250
 1973;Angola;0;0
 1973;Anguilla;0;0
 1973;Antilhas Holandesas;0;0
@@ -548,7 +548,7 @@ ano;pais;qtd_litros;valor_usd
 1973;África do Sul;0;0
 1973;Áustria;0;0
 1974;Afeganistão;0;0
-1974;Alemanha, República Democrática;0;0
+1974;Alemanha;0;0
 1974;Angola;0;0
 1974;Anguilla;0;0
 1974;Antilhas Holandesas;0;0
@@ -685,7 +685,7 @@ ano;pais;qtd_litros;valor_usd
 1974;África do Sul;0;0
 1974;Áustria;0;0
 1975;Afeganistão;0;0
-1975;Alemanha, República Democrática;0;0
+1975;Alemanha;0;0
 1975;Angola;0;0
 1975;Anguilla;0;0
 1975;Antilhas Holandesas;1800;1600
@@ -822,7 +822,7 @@ ano;pais;qtd_litros;valor_usd
 1975;África do Sul;0;0
 1975;Áustria;0;0
 1976;Afeganistão;0;0
-1976;Alemanha, República Democrática;0;0
+1976;Alemanha;0;0
 1976;Angola;0;0
 1976;Anguilla;0;0
 1976;Antilhas Holandesas;0;0
@@ -959,7 +959,7 @@ ano;pais;qtd_litros;valor_usd
 1976;África do Sul;0;0
 1976;Áustria;0;0
 1977;Afeganistão;0;0
-1977;Alemanha, República Democrática;0;0
+1977;Alemanha;0;0
 1977;Angola;0;0
 1977;Anguilla;0;0
 1977;Antilhas Holandesas;0;0
@@ -1096,7 +1096,7 @@ ano;pais;qtd_litros;valor_usd
 1977;África do Sul;0;0
 1977;Áustria;0;0
 1978;Afeganistão;0;0
-1978;Alemanha, República Democrática;0;0
+1978;Alemanha;0;0
 1978;Angola;0;0
 1978;Anguilla;0;0
 1978;Antilhas Holandesas;0;0
@@ -1233,7 +1233,7 @@ ano;pais;qtd_litros;valor_usd
 1978;África do Sul;0;0
 1978;Áustria;0;0
 1979;Afeganistão;0;0
-1979;Alemanha, República Democrática;5400;6500
+1979;Alemanha;5400;6500
 1979;Angola;3465756;2387643
 1979;Anguilla;0;0
 1979;Antilhas Holandesas;4500;1349
@@ -1370,7 +1370,7 @@ ano;pais;qtd_litros;valor_usd
 1979;África do Sul;0;0
 1979;Áustria;0;0
 1980;Afeganistão;0;0
-1980;Alemanha, República Democrática;0;0
+1980;Alemanha;0;0
 1980;Angola;1682244;1118023
 1980;Anguilla;0;0
 1980;Antilhas Holandesas;11773;6586
@@ -1507,7 +1507,7 @@ ano;pais;qtd_litros;valor_usd
 1980;África do Sul;0;0
 1980;Áustria;0;0
 1981;Afeganistão;0;0
-1981;Alemanha, República Democrática;0;0
+1981;Alemanha;0;0
 1981;Angola;0;0
 1981;Anguilla;0;0
 1981;Antilhas Holandesas;0;0
@@ -1644,7 +1644,7 @@ ano;pais;qtd_litros;valor_usd
 1981;África do Sul;0;0
 1981;Áustria;0;0
 1982;Afeganistão;0;0
-1982;Alemanha, República Democrática;0;0
+1982;Alemanha;0;0
 1982;Angola;0;0
 1982;Anguilla;0;0
 1982;Antilhas Holandesas;0;0
@@ -1781,7 +1781,7 @@ ano;pais;qtd_litros;valor_usd
 1982;África do Sul;0;0
 1982;Áustria;0;0
 1983;Afeganistão;0;0
-1983;Alemanha, República Democrática;0;0
+1983;Alemanha;0;0
 1983;Angola;0;0
 1983;Anguilla;0;0
 1983;Antilhas Holandesas;0;0
@@ -1918,7 +1918,7 @@ ano;pais;qtd_litros;valor_usd
 1983;África do Sul;0;0
 1983;Áustria;0;0
 1984;Afeganistão;0;0
-1984;Alemanha, República Democrática;0;0
+1984;Alemanha;0;0
 1984;Angola;0;0
 1984;Anguilla;0;0
 1984;Antilhas Holandesas;0;0
@@ -2055,7 +2055,7 @@ ano;pais;qtd_litros;valor_usd
 1984;África do Sul;0;0
 1984;Áustria;0;0
 1985;Afeganistão;0;0
-1985;Alemanha, República Democrática;67;136
+1985;Alemanha;67;136
 1985;Angola;339;1082
 1985;Anguilla;0;0
 1985;Antilhas Holandesas;0;0
@@ -2192,7 +2192,7 @@ ano;pais;qtd_litros;valor_usd
 1985;África do Sul;0;0
 1985;Áustria;0;0
 1986;Afeganistão;0;0
-1986;Alemanha, República Democrática;1037;1750
+1986;Alemanha;1037;1750
 1986;Angola;774;1718
 1986;Anguilla;130;80
 1986;Antilhas Holandesas;0;0
@@ -2329,7 +2329,7 @@ ano;pais;qtd_litros;valor_usd
 1986;África do Sul;0;0
 1986;Áustria;0;0
 1987;Afeganistão;0;0
-1987;Alemanha, República Democrática;2700;4044
+1987;Alemanha;2700;4044
 1987;Angola;1316;3847
 1987;Anguilla;324;106
 1987;Antilhas Holandesas;0;0
@@ -2466,7 +2466,7 @@ ano;pais;qtd_litros;valor_usd
 1987;África do Sul;0;0
 1987;Áustria;0;0
 1988;Afeganistão;0;0
-1988;Alemanha, República Democrática;2205;3921
+1988;Alemanha;2205;3921
 1988;Angola;18500;12950
 1988;Anguilla;0;0
 1988;Antilhas Holandesas;0;0
@@ -2603,7 +2603,7 @@ ano;pais;qtd_litros;valor_usd
 1988;África do Sul;0;0
 1988;Áustria;388;2025
 1989;Afeganistão;0;0
-1989;Alemanha, República Democrática;197;510
+1989;Alemanha;197;510
 1989;Angola;168;134
 1989;Anguilla;0;0
 1989;Antilhas Holandesas;540;1326
@@ -2740,7 +2740,7 @@ ano;pais;qtd_litros;valor_usd
 1989;África do Sul;0;0
 1989;Áustria;0;0
 1990;Afeganistão;0;0
-1990;Alemanha, República Democrática;0;0
+1990;Alemanha;0;0
 1990;Angola;930;1090
 1990;Anguilla;0;0
 1990;Antilhas Holandesas;1080;2652
@@ -2877,7 +2877,7 @@ ano;pais;qtd_litros;valor_usd
 1990;África do Sul;0;0
 1990;Áustria;0;0
 1991;Afeganistão;0;0
-1991;Alemanha, República Democrática;3780;7182
+1991;Alemanha;3780;7182
 1991;Angola;125;116
 1991;Anguilla;0;0
 1991;Antilhas Holandesas;1080;2640
@@ -3014,7 +3014,7 @@ ano;pais;qtd_litros;valor_usd
 1991;África do Sul;0;0
 1991;Áustria;0;0
 1992;Afeganistão;0;0
-1992;Alemanha, República Democrática;2700;5143
+1992;Alemanha;2700;5143
 1992;Angola;292;332
 1992;Anguilla;0;0
 1992;Antilhas Holandesas;1782;3195
@@ -3151,7 +3151,7 @@ ano;pais;qtd_litros;valor_usd
 1992;África do Sul;0;0
 1992;Áustria;0;0
 1993;Afeganistão;0;0
-1993;Alemanha, República Democrática;0;0
+1993;Alemanha;0;0
 1993;Angola;189;238
 1993;Anguilla;0;0
 1993;Antilhas Holandesas;3434;8448
@@ -3288,7 +3288,7 @@ ano;pais;qtd_litros;valor_usd
 1993;África do Sul;0;0
 1993;Áustria;0;0
 1994;Afeganistão;0;0
-1994;Alemanha, República Democrática;0;0
+1994;Alemanha;0;0
 1994;Angola;0;0
 1994;Anguilla;0;0
 1994;Antilhas Holandesas;0;0
@@ -3425,7 +3425,7 @@ ano;pais;qtd_litros;valor_usd
 1994;África do Sul;0;0
 1994;Áustria;0;0
 1995;Afeganistão;0;0
-1995;Alemanha, República Democrática;20700;40590
+1995;Alemanha;20700;40590
 1995;Angola;24;46
 1995;Anguilla;0;0
 1995;Antilhas Holandesas;2288;5632
@@ -3562,7 +3562,7 @@ ano;pais;qtd_litros;valor_usd
 1995;África do Sul;0;0
 1995;Áustria;0;0
 1996;Afeganistão;0;0
-1996;Alemanha, República Democrática;0;0
+1996;Alemanha;0;0
 1996;Angola;2118;6401
 1996;Anguilla;0;0
 1996;Antilhas Holandesas;2287;5632
@@ -3699,7 +3699,7 @@ ano;pais;qtd_litros;valor_usd
 1996;África do Sul;0;0
 1996;Áustria;0;0
 1997;Afeganistão;0;0
-1997;Alemanha, República Democrática;43;307
+1997;Alemanha;43;307
 1997;Angola;68494;146017
 1997;Anguilla;0;0
 1997;Antilhas Holandesas;0;0
@@ -3836,7 +3836,7 @@ ano;pais;qtd_litros;valor_usd
 1997;África do Sul;463;1673
 1997;Áustria;0;0
 1998;Afeganistão;0;0
-1998;Alemanha, República Democrática;504;700
+1998;Alemanha;504;700
 1998;Angola;15780;34732
 1998;Anguilla;0;0
 1998;Antilhas Holandesas;0;0
@@ -3973,7 +3973,7 @@ ano;pais;qtd_litros;valor_usd
 1998;África do Sul;0;0
 1998;Áustria;0;0
 1999;Afeganistão;0;0
-1999;Alemanha, República Democrática;0;0
+1999;Alemanha;0;0
 1999;Angola;10998;16738
 1999;Anguilla;0;0
 1999;Antilhas Holandesas;0;0
@@ -4110,7 +4110,7 @@ ano;pais;qtd_litros;valor_usd
 1999;África do Sul;0;0
 1999;Áustria;0;0
 2000;Afeganistão;0;0
-2000;Alemanha, República Democrática;9900;15620
+2000;Alemanha;9900;15620
 2000;Angola;249717;368817
 2000;Anguilla;0;0
 2000;Antilhas Holandesas;0;0
@@ -4247,7 +4247,7 @@ ano;pais;qtd_litros;valor_usd
 2000;África do Sul;0;0
 2000;Áustria;0;0
 2001;Afeganistão;0;0
-2001;Alemanha, República Democrática;1673;11157
+2001;Alemanha;1673;11157
 2001;Angola;12150;15529
 2001;Anguilla;0;0
 2001;Antilhas Holandesas;0;0
@@ -4384,7 +4384,7 @@ ano;pais;qtd_litros;valor_usd
 2001;África do Sul;0;0
 2001;Áustria;0;0
 2002;Afeganistão;0;0
-2002;Alemanha, República Democrática;1080;4626
+2002;Alemanha;1080;4626
 2002;Angola;9812;5290
 2002;Anguilla;0;0
 2002;Antilhas Holandesas;0;0
@@ -4521,7 +4521,7 @@ ano;pais;qtd_litros;valor_usd
 2002;África do Sul;0;0
 2002;Áustria;0;0
 2003;Afeganistão;0;0
-2003;Alemanha, República Democrática;0;0
+2003;Alemanha;0;0
 2003;Angola;19937;11437
 2003;Anguilla;0;0
 2003;Antilhas Holandesas;0;0
@@ -4658,7 +4658,7 @@ ano;pais;qtd_litros;valor_usd
 2003;África do Sul;0;0
 2003;Áustria;0;0
 2004;Afeganistão;0;0
-2004;Alemanha, República Democrática;13589;28140
+2004;Alemanha;13589;28140
 2004;Angola;37573;50382
 2004;Anguilla;0;0
 2004;Antilhas Holandesas;0;0
@@ -4795,7 +4795,7 @@ ano;pais;qtd_litros;valor_usd
 2004;África do Sul;0;0
 2004;Áustria;0;0
 2005;Afeganistão;0;0
-2005;Alemanha, República Democrática;57393;106702
+2005;Alemanha;57393;106702
 2005;Angola;24056;33039
 2005;Anguilla;0;0
 2005;Antilhas Holandesas;4259;6206
@@ -4932,7 +4932,7 @@ ano;pais;qtd_litros;valor_usd
 2005;África do Sul;0;0
 2005;Áustria;0;0
 2006;Afeganistão;0;0
-2006;Alemanha, República Democrática;38302;89231
+2006;Alemanha;38302;89231
 2006;Angola;3766;18293
 2006;Anguilla;0;0
 2006;Antilhas Holandesas;19116;24419
@@ -5069,7 +5069,7 @@ ano;pais;qtd_litros;valor_usd
 2006;África do Sul;0;0
 2006;Áustria;0;0
 2007;Afeganistão;0;0
-2007;Alemanha, República Democrática;119512;238052
+2007;Alemanha;119512;238052
 2007;Angola;25931;49753
 2007;Anguilla;0;0
 2007;Antilhas Holandesas;17025;17949
@@ -5206,7 +5206,7 @@ ano;pais;qtd_litros;valor_usd
 2007;África do Sul;0;0
 2007;Áustria;0;0
 2008;Afeganistão;0;0
-2008;Alemanha, República Democrática;265742;429970
+2008;Alemanha;265742;429970
 2008;Angola;25721;71083
 2008;Anguilla;0;0
 2008;Antilhas Holandesas;17938;22908
@@ -5343,7 +5343,7 @@ ano;pais;qtd_litros;valor_usd
 2008;África do Sul;0;0
 2008;Áustria;0;0
 2009;Afeganistão;0;0
-2009;Alemanha, República Democrática;225086;393482
+2009;Alemanha;225086;393482
 2009;Angola;54786;84235
 2009;Anguilla;0;0
 2009;Antilhas Holandesas;8235;10651
@@ -5480,7 +5480,7 @@ ano;pais;qtd_litros;valor_usd
 2009;África do Sul;0;0
 2009;Áustria;0;0
 2010;Afeganistão;0;0
-2010;Alemanha, República Democrática;27715;138666
+2010;Alemanha;27715;138666
 2010;Angola;33557;189891
 2010;Anguilla;0;0
 2010;Antilhas Holandesas;9810;12808
@@ -5617,7 +5617,7 @@ ano;pais;qtd_litros;valor_usd
 2010;África do Sul;0;0
 2010;Áustria;0;0
 2011;Afeganistão;0;0
-2011;Alemanha, República Democrática;36070;144150
+2011;Alemanha;36070;144150
 2011;Angola;13889;69001
 2011;Anguilla;0;0
 2011;Antilhas Holandesas;7335;10188
@@ -5754,7 +5754,7 @@ ano;pais;qtd_litros;valor_usd
 2011;África do Sul;0;0
 2011;Áustria;0;0
 2012;Afeganistão;0;0
-2012;Alemanha, República Democrática;8189;56342
+2012;Alemanha;8189;56342
 2012;Angola;2833;8861
 2012;Anguilla;0;0
 2012;Antilhas Holandesas;9247;14081
@@ -5891,7 +5891,7 @@ ano;pais;qtd_litros;valor_usd
 2012;África do Sul;0;0
 2012;Áustria;0;0
 2013;Afeganistão;0;0
-2013;Alemanha, República Democrática;61699;265978
+2013;Alemanha;61699;265978
 2013;Angola;1573;9300
 2013;Anguilla;0;0
 2013;Antilhas Holandesas;11281;19565
@@ -6028,7 +6028,7 @@ ano;pais;qtd_litros;valor_usd
 2013;África do Sul;0;0
 2013;Áustria;0;0
 2014;Afeganistão;0;0
-2014;Alemanha, República Democrática;213348;761653
+2014;Alemanha;213348;761653
 2014;Angola;12182;23124
 2014;Anguilla;0;0
 2014;Antilhas Holandesas;4455;7169
@@ -6165,7 +6165,7 @@ ano;pais;qtd_litros;valor_usd
 2014;África do Sul;0;0
 2014;Áustria;0;0
 2015;Afeganistão;0;0
-2015;Alemanha, República Democrática;10680;44780
+2015;Alemanha;10680;44780
 2015;Angola;1908;17089
 2015;Anguilla;0;0
 2015;Antilhas Holandesas;6660;10545
@@ -6302,7 +6302,7 @@ ano;pais;qtd_litros;valor_usd
 2015;África do Sul;0;0
 2015;Áustria;0;0
 2016;Afeganistão;0;0
-2016;Alemanha, República Democrática;14012;68109
+2016;Alemanha;14012;68109
 2016;Angola;7359;35390
 2016;Anguilla;0;0
 2016;Antilhas Holandesas;16641;26450
@@ -6439,7 +6439,7 @@ ano;pais;qtd_litros;valor_usd
 2016;África do Sul;0;0
 2016;Áustria;675;5220
 2017;Afeganistão;0;0
-2017;Alemanha, República Democrática;15467;87702
+2017;Alemanha;15467;87702
 2017;Angola;10170;61680
 2017;Anguilla;0;0
 2017;Antilhas Holandesas;5400;8550
@@ -6576,7 +6576,7 @@ ano;pais;qtd_litros;valor_usd
 2017;África do Sul;0;0
 2017;Áustria;0;0
 2018;Afeganistão;0;0
-2018;Alemanha, República Democrática;10794;45382
+2018;Alemanha;10794;45382
 2018;Angola;477;709
 2018;Anguilla;0;0
 2018;Antilhas Holandesas;0;0
@@ -6713,7 +6713,7 @@ ano;pais;qtd_litros;valor_usd
 2018;África do Sul;0;0
 2018;Áustria;0;0
 2019;Afeganistão;0;0
-2019;Alemanha, República Democrática;3660;25467
+2019;Alemanha;3660;25467
 2019;Angola;345;1065
 2019;Anguilla;0;0
 2019;Antilhas Holandesas;0;0
@@ -6850,7 +6850,7 @@ ano;pais;qtd_litros;valor_usd
 2019;África do Sul;26;95
 2019;Áustria;0;0
 2020;Afeganistão;0;0
-2020;Alemanha, República Democrática;6261;32605
+2020;Alemanha;6261;32605
 2020;Angola;0;0
 2020;Anguilla;0;0
 2020;Antilhas Holandesas;0;0
@@ -6987,7 +6987,7 @@ ano;pais;qtd_litros;valor_usd
 2020;África do Sul;4;21
 2020;Áustria;0;0
 2021;Afeganistão;11;46
-2021;Alemanha, República Democrática;2698;6741
+2021;Alemanha;2698;6741
 2021;Angola;0;0
 2021;Anguilla;0;0
 2021;Antilhas Holandesas;0;0
@@ -7124,7 +7124,7 @@ ano;pais;qtd_litros;valor_usd
 2021;África do Sul;0;0
 2021;Áustria;0;0
 2022;Afeganistão;0;0
-2022;Alemanha, República Democrática;7630;45367
+2022;Alemanha;7630;45367
 2022;Angola;4068;4761
 2022;Anguilla;0;0
 2022;Antilhas Holandesas;0;0
@@ -7261,7 +7261,7 @@ ano;pais;qtd_litros;valor_usd
 2022;África do Sul;0;0
 2022;Áustria;6;212
 2023;Afeganistão;0;0
-2023;Alemanha, República Democrática;4806;31853
+2023;Alemanha;4806;31853
 2023;Angola;0;0
 2023;Anguilla;0;0
 2023;Antilhas Holandesas;0;0
